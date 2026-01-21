@@ -1,0 +1,64 @@
+/* ====== CONFIGURACIÓN GENERAL ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #6a1b9a; /* morado */
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    line-height: 1.6;
+}
+
+/* ====== MENÚ ====== */
+nav {
+    background-color: #4a148c;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ====== CONTENEDOR GENERAL ====== */
+.contenido {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.85);
+    border-radius: 10px;
+}
+
+/* ====== IMÁGENES (ESTA ES LA PARTE CLAVE) ====== */
+img {
+    width: 100%;      /* ?? ESTO SOLUCIONA EL PROBLEMA */
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* ====== BANNER ====== */
+.banner img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+}
+
+/* ====== TÍTULOS ====== */
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/
